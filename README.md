@@ -43,6 +43,12 @@ AI assistance should be treated as support rather than a substitute for expert r
 
 Several risks remain. AI models can produce fluent but incorrect statements, and recommendations should be checked against the cited primary literature and toolbox documentation. Performance may also vary across model versions, and the knowledge base may lag behind the literature or reflect gaps in the curated sources. For this reason, the card architecture is versioned and open to correction.
 
+## How to Cite
+
+If you use the TMS-EEG Skills Bundle or either of its skills in your work, please cite the project paper as **(Syrov et al., 2026)**.
+
+Syrov, N., Nasibullina, A., Rademacher, R., Lev, Y., & Kobeleva, X. (2026). Structured AI-agent skills for TMS-EEG: Enhancing methodological reproducibility and knowledge transfer. *Brain Horizons*, *1*(1), 40–42.
+
 ## License
 
 This project is licensed under the MIT License.
